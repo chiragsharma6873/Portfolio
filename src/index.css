@@ -1,5 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Sora", system-ui, sans-serif;
+}
 /* ---------- tokens ---------- */
 :root {
   --x-bg: #0a0a0a;
@@ -10,7 +14,7 @@
   --x-line-2: #3a3b40;
   --x-lime: #c6ff6b;
   --x-lime-ink: #0a0a0a;
-  --x-sans: "Space Grotesk", system-ui, sans-serif;
+  --x-sans: "Sora", system-ui, sans-serif;
   --x-mono: "DM Mono", ui-monospace, monospace;
   --x-pad: clamp(20px, 5vw, 64px);
   --x-max: 1320px;
@@ -29,7 +33,7 @@ body {
   min-width: 320px;
   background: var(--x-bg);
   color: var(--x-ink);
-  font: 400 16px/1.6 var(--x-sans);
+  font: 400 15px/1.55 var(--x-sans);
   letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -342,8 +346,8 @@ button:focus-visible {
   padding: 6px 12px;
 }
 .x-title {
-  font: 700 clamp(52px, 10.5vw, 156px)/0.9 var(--x-sans);
-  letter-spacing: -0.055em;
+  font: 700 clamp(48px, 9vw, 130px)/0.9 var(--x-sans);
+  letter-spacing: -0.065em;
   margin: 0 0 32px;
   text-transform: uppercase;
 }
@@ -777,8 +781,8 @@ button:focus-visible {
   transform: translateX(4px);
 }
 .x-wm {
-  font: 700 clamp(90px, 25vw, 380px)/0.8 var(--x-sans);
-  letter-spacing: -0.07em;
+  font: 700 clamp(80px, 21vw, 310px)/0.8 var(--x-sans);
+  letter-spacing: -0.075em;
   text-align: center;
   color: #66676c;
   margin: 0 0 24px;
